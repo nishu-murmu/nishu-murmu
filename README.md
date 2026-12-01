@@ -6,6 +6,7 @@ Software Developer and Open Source Enthusiast.
 - [WXT](https://github.com/wxt-dev/wxt) — Next-gen web extension framework. MV2/MV3, all browsers, HMR, file-based entrypoints, auto-imports. 10k+ stars.
 
  ### Personal Projects
+- [GymRegister](https://gymregister.in/) — Members, biometric attendance, GST billing, enquiries, trainers and branches on one board. Built for Indian gyms.
 - [packall](https://github.com/nishu-murmu/packall) — Keyboard-driven catalogue of essential Linux software.
 - [hushpad](https://hushpad.pages.dev/) — A browser extension with end-to-end encrypted notes and environment variables in your browser's new tab.
 - [typinground](https://typinground.in) — A browser extension that turns the article you're reading into typing practice.
